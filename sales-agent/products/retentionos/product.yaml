@@ -4,7 +4,7 @@ name: RetentionOS
 sender:
   name: Ambar Utkarsh
   title: Founder
-  email: TODO@your-sending-domain.com   # TODO: a mailbox on a separate sending domain
+  email: hello@ambarutkarsh.com
 
 pitch: >
   RetentionOS helps health insurers keep members at renewal. It predicts which policies
@@ -45,9 +45,9 @@ sending:
   follow_up_days: [3, 7]
   require_approval: true      # every email waits for you in the outbox
   send_to_catch_all: false
-  timezone: Asia/Kolkata      # TODO: your timezone
+  timezone: Europe/Dublin
   quiet_hours: {start: "20:00", end: "08:00"}
 
 footer: |
-  TODO: Company legal name, postal address
+  RetentionOS, Sandyford Central, Dublin 18, Ireland
   Not relevant to you? Reply "unsubscribe" and I won't email again.

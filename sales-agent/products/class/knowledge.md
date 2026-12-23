@@ -7,7 +7,7 @@ nothing to show in an AI PM interview.
 
 ## What Class is
 - A 6-month AI Product Management course taught by Ambar Utkarsh, a practitioner
-- Class Pro: lifetime access to every course artifact for 5,000: AI PRDs, evaluation plans,
+- Class Pro: lifetime access to every course artifact for €5,000: AI PRDs, evaluation plans,
   model-selection and launch templates, case studies, frameworks
 - Portfolio-ready project work
 

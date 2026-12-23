@@ -9,16 +9,16 @@ name: "Class: AI Product Management"
 sender:
   name: Ambar Utkarsh
   title: Founder and Instructor
-  email: TODO@your-sending-domain.com   # TODO
+  email: hello@ambarutkarsh.com
 
 pitch: >
   Class is a 6-month AI Product Management course taught by Ambar Utkarsh for students and
   professionals moving into AI PM roles. Class Pro gives lifetime access to every course
   artifact (AI PRDs, evaluation plans, model-selection and launch templates, case studies)
-  for 5,000.
+  for €5,000.
 
 offer:
-  entry: "Class Pro: all course artifacts for 5,000, or a free sample artifact first"   # TODO: add currency (INR? USD?)
+  entry: "Class Pro: all course artifacts for €5,000, or a free sample artifact first"
   main: The 6-month AI Product Management course, taught by Ambar   # TODO: add price if you want it mentioned
   goal: >
     For institutions and communities: a short call about offering Class or a free AI PM session
@@ -56,9 +56,9 @@ sending:
   follow_up_days: [4]
   require_approval: true
   send_to_catch_all: false
-  timezone: Asia/Kolkata      # TODO
+  timezone: Europe/Dublin
   quiet_hours: {start: "20:00", end: "08:00"}
 
 footer: |
-  TODO: your name or business name, postal address
+  Ambar Utkarsh, Class, Sandyford Central, Dublin 18, Ireland
   Not relevant to you? Reply "unsubscribe" and I won't email again.
