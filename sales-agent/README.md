@@ -32,6 +32,13 @@ python3 -m venv .venv && source .venv/bin/activate && pip install -e .
 cp .env.example .env
 ```
 
+On Windows (PowerShell):
+
+```powershell
+py -m venv .venv; .venv\Scripts\Activate.ps1; pip install -e .
+copy .env.example .env
+```
+
 1. **Mailbox:** create a Google Workspace mailbox on a *separate* domain (e.g. tryretentionos.com),
    not your main one. Turn on 2-step verification, create an App Password, and put the address
    and App Password in `.env` as `SMTP_USER` / `SMTP_PASSWORD`.

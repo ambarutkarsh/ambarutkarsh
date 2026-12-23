@@ -113,7 +113,7 @@ def load_product(slug: str) -> Product:
     path = folder / "product.yaml"
     if not path.exists():
         raise ConfigError(f"No product '{slug}'. Known products: {', '.join(list_products())}")
-    raw = yaml.safe_load(path.read_text()) or {}
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     knowledge_path = folder / "knowledge.md"
     try:
         return Product(
@@ -126,7 +126,7 @@ def load_product(slug: str) -> Product:
             research=raw.get("research") or {},
             sending=raw.get("sending") or {},
             footer=raw.get("footer", ""),
-            knowledge=knowledge_path.read_text() if knowledge_path.exists() else "",
+            knowledge=knowledge_path.read_text(encoding="utf-8") if knowledge_path.exists() else "",
         )
     except KeyError as e:
         raise ConfigError(f"{path}: missing required field {e}") from None
@@ -139,7 +139,7 @@ def resolve_products(arg: str | None) -> list[Product]:
 
 
 def playbook(name: str) -> str:
-    return (PLAYBOOK_DIR / f"{name}.md").read_text()
+    return (PLAYBOOK_DIR / f"{name}.md").read_text(encoding="utf-8")
 
 
 def load_env(path: Path | None = None) -> dict[str, str]:
@@ -147,7 +147,7 @@ def load_env(path: Path | None = None) -> dict[str, str]:
     env = dict(os.environ)
     path = path or ROOT / ".env"
     if path.exists():
-        for line in path.read_text().splitlines():
+        for line in path.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if not line or line.startswith("#") or "=" not in line:
                 continue

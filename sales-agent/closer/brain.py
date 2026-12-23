@@ -56,12 +56,13 @@ class Brain:
         self.retries = retries
 
     def ask(self, prompt: str, *, research: bool = False) -> str:
-        if not shutil.which("claude"):
+        exe = shutil.which("claude")   # full path, so Windows' claude.cmd works too
+        if not exe:
             raise BrainError("Claude Code CLI not found. Install it from https://claude.com/download "
                              "and run `claude` once to log in.")
         tools = ",".join(RESEARCH_TOOLS) if research else ""
-        cmd = ["claude", "-p", "--output-format", "json", "--strict-mcp-config",
-               "--system-prompt", SYSTEM, "--tools", tools]
+        cmd = [exe, "-p", "--output-format", "json", "--strict-mcp-config",
+               "--system-prompt", SYSTEM, f"--tools={tools}"]   # '=' form: Windows .cmd drops a bare ""
         if research:
             cmd += ["--allowedTools", tools]
         if self.model:
@@ -72,7 +73,7 @@ class Brain:
             if attempt:
                 time.sleep(5 * 2 ** (attempt - 1))
             try:
-                proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
+                proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
                                       timeout=self.timeout)
             except subprocess.TimeoutExpired:
                 last = f"timed out after {self.timeout}s"
