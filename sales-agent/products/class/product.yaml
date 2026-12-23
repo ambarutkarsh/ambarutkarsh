@@ -13,12 +13,12 @@ sender:
 
 pitch: >
   Class is a 6-month AI Product Management course taught by Ambar Utkarsh for students and
-  professionals moving into AI PM roles. Class Pro gives lifetime access to every course
+  professionals moving into AI PM roles. Class Pro gives access to every course
   artifact (AI PRDs, evaluation plans, model-selection and launch templates, case studies)
-  for €5,000.
+  for €100 a month.
 
 offer:
-  entry: "Class Pro: all course artifacts for €5,000, or a free sample artifact first"
+  entry: "Class Pro: all course artifacts for €100 a month, cancel anytime, or a free sample artifact first"
   main: The 6-month AI Product Management course, taught by Ambar   # TODO: add price if you want it mentioned
   goal: >
     For institutions and communities: a short call about offering Class or a free AI PM session

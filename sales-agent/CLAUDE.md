@@ -2,7 +2,7 @@
 
 This folder is Ambar's cold-email agent for two products: RetentionOS (renewal/retention
 software for health insurers worldwide) and Class (a 6-month AI Product Management course,
-plus Class Pro: all artifacts for €5,000). Ambar wants low effort: do things for them, ask
+plus Class Pro: all artifacts for €100 a month). Ambar wants low effort: do things for them, ask
 one question at a time, and keep explanations short.
 
 ## When opened
